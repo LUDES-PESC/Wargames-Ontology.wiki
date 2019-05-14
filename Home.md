@@ -1,3 +1,3 @@
 Welcome to the Wargames-Ontology wiki!
 
-[Wargames] put [Players] against each other in a [Scenary] which has [Objectives]
+[Wargames](Wargames) put [Players](Players) against each other in a [Scenary](Scenary) which has [Objectives](Objectives)
